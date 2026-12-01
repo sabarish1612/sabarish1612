@@ -24,10 +24,7 @@ I am currently expanding my skills in **Machine Learning, Generative AI, Power B
 
 **Currently Learning**
 
-![Machine Learning](https://img.shields.io/badge/Machine_Learning-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-![Generative AI](https://img.shields.io/badge/Generative_AI-412991?style=flat-square&logo=openai&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
-![Excel](https://img.shields.io/badge/Advanced_Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white)
+<img alt="Machine Learning, Generative AI, Power BI, Advanced Excel" title="Machine Learning · Generative AI · Power BI · Advanced Excel" src="assets/currently-learning.svg"/>
 
 </div>
 
