@@ -24,10 +24,10 @@ I am currently expanding my skills in **Machine Learning, Generative AI, Power B
 
 **Currently Learning**
 
-<img alt="Machine Learning" title="Machine Learning" src="https://skillicons.dev/icons?i=sklearn" width="48" height="48"/>&nbsp;
-<img alt="Generative AI" title="Generative AI" src="https://img.icons8.com/fluency/96/chatgpt.png" width="48" height="48"/>&nbsp;
-<img alt="Power BI" title="Power BI" src="https://img.icons8.com/color/96/power-bi.png" width="48" height="48"/>&nbsp;
-<img alt="Advanced Excel" title="Advanced Excel" src="https://img.icons8.com/color/96/microsoft-excel-2019--v1.png" width="48" height="48"/>
+![Machine Learning](https://img.shields.io/badge/Machine_Learning-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![Generative AI](https://img.shields.io/badge/Generative_AI-412991?style=flat-square&logo=openai&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
+![Excel](https://img.shields.io/badge/Advanced_Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white)
 
 </div>
 
