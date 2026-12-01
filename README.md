@@ -18,7 +18,7 @@ I am currently expanding my skills in **Machine Learning, Generative AI, Power B
 
 <div align="center">
 
-<img alt="Python, MySQL, Git, GitHub" src="https://skillicons.dev/icons?i=python,mysql,git,github&perline=4"/>
+<img alt="Python, MySQL, Git, GitHub" title="Python · MySQL · Git · GitHub" src="assets/tech-skills.svg"/>
 
 <br/><br/>
 
