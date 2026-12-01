@@ -4,9 +4,7 @@
 
 <img alt="Python developer · AI/ML · Data" src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=20&pause=1200&color=1E88E5&center=true&vCenter=true&width=700&height=50&lines=Computer+Science+(AI+%26+ML)+Graduate;Python+%26+MySQL+Developer;Open+to+entry-level+software+%26+data+roles" />
 
-<a href="https://sabarishportfolio-two.vercel.app"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-Visit_site-1E88E5?style=for-the-badge&logo=vercel&logoColor=white"/></a>
 <a href="https://linkedin.com/in/sabarish-s1612"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Sabarish_S-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-<a href="mailto:sabarishcs2023@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-Contact_me-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 
 </div>
 
